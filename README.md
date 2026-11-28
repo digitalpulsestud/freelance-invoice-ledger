@@ -42,3 +42,7 @@ The [hourly rate calculator](https://github.com/digitalpulsestud/freelance-hourl
 
 - [Freelance Hourly Rate Calculator](https://github.com/digitalpulsestud/freelance-hourly-rate-calculator) - compute your real billable rate
 - [invoice-chaser-mini](https://github.com/digitalpulsestud/invoice-chaser-mini) - the chase ladder as a command-line tool, writes the reminder email for you
+
+## Also from this store
+
+- **client-profit-audit** — which projects actually made money? Post-project audit CSV in one command: [github.com/digitalpulsestud/client-profit-audit](https://github.com/digitalpulsestud/client-profit-audit)
