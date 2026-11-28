@@ -37,3 +37,8 @@ MIT — use it, fork it, ship it to your clients. Attribution appreciated, not r
 ## More free tools
 
 The [hourly rate calculator](https://github.com/digitalpulsestud/freelance-hourly-rate-calculator) in this series turns a take-home target into a defensible rate - same worked-example style, MIT.
+
+## More free tools
+
+- [Freelance Hourly Rate Calculator](https://github.com/digitalpulsestud/hourly-rate-calculator) - compute your real billable rate
+- [invoice-chaser-mini](https://github.com/digitalpulsestud/invoice-chaser-mini) - the chase ladder as a command-line tool, writes the reminder email for you
