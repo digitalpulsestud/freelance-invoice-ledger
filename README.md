@@ -33,3 +33,7 @@ There are no income promises anywhere in this template. It helps you collect mon
 
 ## License
 MIT — use it, fork it, ship it to your clients. Attribution appreciated, not required.
+
+## More free tools
+
+The [hourly rate calculator](https://github.com/digitalpulsestud/freelance-hourly-rate-calculator) in this series turns a take-home target into a defensible rate - same worked-example style, MIT.
