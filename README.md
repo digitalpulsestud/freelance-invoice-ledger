@@ -40,5 +40,5 @@ The [hourly rate calculator](https://github.com/digitalpulsestud/freelance-hourl
 
 ## More free tools
 
-- [Freelance Hourly Rate Calculator](https://github.com/digitalpulsestud/hourly-rate-calculator) - compute your real billable rate
+- [Freelance Hourly Rate Calculator](https://github.com/digitalpulsestud/freelance-hourly-rate-calculator) - compute your real billable rate
 - [invoice-chaser-mini](https://github.com/digitalpulsestud/invoice-chaser-mini) - the chase ladder as a command-line tool, writes the reminder email for you
